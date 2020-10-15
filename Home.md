@@ -24,19 +24,19 @@
 
  
 
-                                    100          5000          100,000          1000,0000
+                                    100          5000                100,000              1000,000
 
-          Insertion Sort		
+          Insertion Sort             0        00:00:00.22          00:00:09.382          00:20:30.906
 		
-          Selection sort		
+          Selection sort             0	      00:00:00.31          00:00:12.466          00:22:29.846
 	
-          Bubble Sort		
+          Bubble Sort                0        00:00:00.189         00:01:19.854               ?
 		
-          Merge sort		
+          Merge sort	             0        00:00:00.9           00:00:01.832          00:03:04.119
 		
-          Quicksort		
+          Quicksort	             0        00:00:00.1           00:00:00.20           00:00:00.247
 		
-          Using Lambda				
+          Using Lambda	             0             0                    0                     0
  
 
 3-Which algorithm wins? 
