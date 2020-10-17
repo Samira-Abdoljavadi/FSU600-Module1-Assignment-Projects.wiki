@@ -1,4 +1,4 @@
-                                                                         FIRST PART
+                                                                 FIRST PART
 
 1-Create a dynamic link library with the name Algorithms that contains:
 
