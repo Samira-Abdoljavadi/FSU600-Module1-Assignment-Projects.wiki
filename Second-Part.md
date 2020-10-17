@@ -20,11 +20,11 @@
 
                          (target is the first item in the array)          (target is middle item in array)          (target is the last item in Array)
 
-     Linear Search			
+          Linear Search			
 
-     Binary Search			
+          Binary Search			
 
-     Using Lambda			
+          Using Lambda			
 
 3-Which algorithm wins?
 
