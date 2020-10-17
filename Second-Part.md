@@ -22,7 +22,7 @@
 
           Linear Search                     0                               0,1                            0,2                         0,3
 
-          Binary Search	                    0                                0                              0                           0
+          Binary Search                     0                                0                              0                           0
 
           Using Lambda                     0,3                              0,3                            0,3                         0,3
 
