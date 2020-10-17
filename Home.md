@@ -3,6 +3,7 @@
                                                Hand In: Lab Algorithms and functional programming
 There are 4 PART in this Project. 
           
-          FIRST PART [FIRST PART](https://github.com/Samira-Abdoljavadi/FSU600-Module1-Assignment-Projects/wiki/First-Part)
+          FIRST PART https://github.com/Samira-Abdoljavadi/FSU600-Module1-Assignment-Projects/wiki/First-Part
+
 
                                                                    
