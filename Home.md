@@ -1,6 +1,8 @@
 
-                                                  Welcome to the FSU600-Module1-Assignment-Projects wiki!
-                                                    Hand In: Lab Algorithms and functional programming
+                                             Welcome to the FSU600-Module1-Assignment-Projects wiki!
+                                               Hand In: Lab Algorithms and functional programming
+
+                                                                   FIRST PART
 
 1-Create a dynamic link library with the name Algorithms that contains:
 
