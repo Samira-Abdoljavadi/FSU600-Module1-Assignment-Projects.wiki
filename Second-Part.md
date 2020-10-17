@@ -16,15 +16,15 @@
 
  
 
-                                         Best case                                  Average case                                Worst case
+                                         Best Case                    Average Case                    Worst Case                    Not Found
 
-                         (target is the first item in the array)          (target is middle item in array)          (target is the last item in Array)
+                                (first item in the array)        (middle item in array)          (last item in Array)
 
-          Linear Search			
+          Linear Search                     0                               0,1                            0,2                         0,3
 
-          Binary Search			
+          Binary Search	                    0                                0                              0                           0
 
-          Using Lambda			
+          Using Lambda                     0,3                              0,3                            0,3                         0,3
 
 3-Which algorithm wins?
 
