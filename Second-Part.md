@@ -28,6 +28,8 @@
 
 3-Which algorithm wins?
 
+          Binary Search
+
 4-Reflect on the results.
 
 6-Instead of calling the searching algorithms, search using Lambda expression, and then fill in the table with running time.
